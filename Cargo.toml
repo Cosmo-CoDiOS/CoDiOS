@@ -38,7 +38,7 @@ emulator = ["embedded-graphics-simulator/with-sdl"]
 embedded-graphics = "0.8.2"
 
 embassy-stm32 = { version = "0.6.0", features = ["defmt", "unstable-pac", "stm32l4r9ai", "memory-x", "time-driver-any", "exti", "chrono", "single-bank"]  }
-embassy-sync = { version = "0.8.0", features = ["defmt"] }
+embassy-sync = { version = "0.9.0", features = ["defmt"] }
 embassy-executor = { version = "0.10.0", features = ["nightly", "executor-thread", "defmt", "platform-cortex-m"] }
 embassy-time = { version = "0.5.1", features = ["defmt", "defmt-timestamp-uptime", "tick-hz-32_768"] }
 embassy-embedded-hal = { version = "0.6.0" }
